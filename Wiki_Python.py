@@ -300,3 +300,10 @@ print(driver.title)
 driver.quit()
 
 #----------------------------------------------------------------------------------------------
+Fixture w pytest → to funkcja, która:
+-> przygotowuje coś dla testu (dane, obiekt, konfigurację, stan aplikacji)
+-> jest automatycznie przekazywana do testu jako argument
+
+Jednym zdaniem:
+Fixture = „automatyczny dostawca rzeczy potrzebnych do testów”
+

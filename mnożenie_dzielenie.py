@@ -7,9 +7,6 @@
 
 
 
-import random
-from colorama import Fore, Back, Style
-
 
 print (Fore.LIGHTBLUE_EX + 'Witaj w programie tabliczka mnożenia')
 print(Style.RESET_ALL)
