@@ -53,7 +53,7 @@ with open('c:\\Python_Projects\\Karol2_matrix.txt', 'w', encoding='utf-8') as no
 
 print("✅ Utworzono nowy plik: Karol2_matrix.txt z dopisanym słowem 'matrix'!")
 
--------------------------------------------------------------------------------
+#-------------------------------------------------------------------------------
 with open('c:\\Python_Projects\\Karol2.txt', 'r', encoding='utf-8') as plik:
     linie = plik.readlines()
 
@@ -92,7 +92,3 @@ else:
     print ('plik nie został znaleziony')
 
 #-----------------------------------------------------------------------------------
-
-with open('C:\\Users\\engin\\OneDrive\\Desktop\\Rozwój_Osobisty\\Wire Harnesses Engineer\\Kalkulacja.xlsx', 'r', encoding='utf-8') as file:
-    for cela in file:
-        if Wiazka in cela or Marża:

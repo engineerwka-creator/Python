@@ -1,41 +1,4 @@
 #---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-PYTHON DEVELOPER
-
-| Kategoria                     | Junior                                                                 | Mid                                                                                     |
-|------------------------------|-------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
-| Składnia i struktury danych  | Podstawowe struktury danych (listy, słowniki, krotki, zbiory).         | Zaawansowane idiomy: list/dict comprehension, f-strings, moduł `collections`.            |
-| OOP                          | Klasy, obiekty, proste dziedziczenie.                                  | SOLID, polimorfizm, wzorce projektowe.                                                   |
-| Zaawansowane mechanizmy      | Podstawy wyjątków (`try/except`).                                      | Dekoratory, generatory, context managers, świadomość GIL.                                |
-| Algorytmy / Złożoność        | Rozwiązywanie prostych problemów bez analizy złożoności.               | Analiza O(n), optymalizacja wyboru struktur danych.                                      |
-| Czysty kod                   |• Zgodność z PEP8, krótkie funkcje.                                      | Refaktoryzacja, modularność, projektowanie architektury.                                |
-| Testy                        |• Proste testy jednostkowe, uruchamianie istniejących testów.            | Testy integracyjne, mocking, `pytest` (fixture’y, parametryzacja).                       |
-| Git                          | clone, commit, push, pull                                               | rebase, rozwiązywanie konfliktów, strategie branchowania.                                |
-| Środowisko pracy             |• `venv`, `pipenv`                                                        | Docker, docker-compose.                                                                  |
-| Bazy danych                  |• CRUD, podstawy SQL, proste ORM                                          | Zaawansowany SQL, indeksy, migracje (Alembic), optymalizacja zapytań.                    |
-| API                          |• Proste endpointy w Flask/Django.                                       | REST, GraphQL, middleware, serializacja, walidacja.                                      |
-| Bezpieczeństwo               |• Podstawy uwierzytelniania.                                              | Zrozumienie XSS, CSRF, SQL Injection, stosowanie dobrych praktyk bezpieczeństwa.         |
-| Wydajność / skalowanie       | Brak wiedzy o optymalizacji.                                            | Cache (Redis), async/await, FastAPI, podstawy profilowania i optymalizacji aplikacji.    |
-
-TOOLS:
-• Python 3.x
-• PyCharm / VS Code
-• pip, venv, pipenv, poetry
-• Git, GitHub/GitLab/Bitbucket
-• pytest, unittest, coverage
-• black, flake8, pylint, mypy
-• Docker, docker-compose
-• Virtualenv / pyenv
-• Jupyter Notebook
-• FastAPI / Django / Flask
-• SQLAlchemy, Alembic
-• Requests, httpx
-• Celery, Redis
-• PostgreSQL / MySQL / SQLite
-• REST API tools: Postman, Insomnia
-• Logging (logging, structlog)
-• CI/CD: GitHub Actions / GitLab CI
-
-#---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 EMBEDDED SYSTEM ENGINEER
 
 | Kategoria                         | Junior Embedded Engineer                                                                   | Mid Embedded Engineer                                                                                  |
@@ -71,44 +34,6 @@ TOOLS:
 • narzędzia do pomiarów energii: Power Profiler Kit, Otii Arc
 • Docker (dla CI)
 • Jira / Confluence
-
-#---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-AUTOMATION TEST ENGINEER
-
-| Kategoria                          | Junior Automation Test Engineer                                                             | Mid Automation Test Engineer                                                                                   |
-|-----------------------------------|----------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
-| Podstawy testowania               | Znajomość podstaw ISTQB, rodzaje testów, cykl życia oprogramowania.                         | Głębokie zrozumienie strategii testowania, analiz ryzyka, projektowania scenariuszy testowych.                |
-| Testy manualne                    | Pisanie prostych przypadków testowych i wykonywanie testów.                                 | Projektowanie kompletnych scenariuszy, tworzenie planów testów, analiza defektów i ich priorytów.             |
-| Języki programowania              | Podstawy jednego języka (Python/Java/JavaScript).                                           | Biegłość w języku automatyzacji + dobre praktyki OOP, refaktoryzacja kodu frameworków.                         |
-| Automatyzacja testów              | Tworzenie prostych skryptów automatyzacji.                                                  | Projektowanie frameworków automatyzacji, utrzymywanie i rozwijanie istniejących rozwiązań.                     |
-| Testy UI                          | Selenium, Playwright – podstawy (lokatory, proste testy).                                   | Zaawansowane lokatory, page object pattern, obsługa danych testowych, stabilizacja testów UI.                 |
-| Testy API                         |• Podstawy Postmana, proste testy API (GET/POST).                                             | Automatyzacja API w narzędziach (REST Assured, pytest + requests), mockowanie, testy kontraktowe.              |
-| Testy integracyjne / E2E          |• Uruchamianie gotowych testów E2E.                                                           | Projektowanie i optymalizacja pełnych testów E2E, orkiestracja testów, testy w pipeline’ach CI.               |
-| CI/CD                             |• Znajomość podstaw działania pipeline’ów.                                                    | Tworzenie i konfiguracja pipeline’ów (GitHub Actions, GitLab CI, Jenkins).                                      |
-| Narzędzia testowe                 | Podstawy Jiry, TestRail; podstawy Git.                                                      | Zaawansowane użycie systemów zarządzania testami i Git (branching, code review).                               |
-| Bazy danych                       |• Proste zapytania SQL (SELECT).                                                              | Złożone zapytania, JOINy, testowanie warstw danych, walidacja danych w automatyzacji.                          |
-| Architektura systemu              |• Ogólny zarys działania aplikacji webowych i API.                                            | Analiza architektury systemu, identyfikacja punktów krytycznych, współpraca z developmentem przy projektowaniu.|
-| Testy wydajności                  |• Podstawy JMeter / k6 (uruchamianie scenariuszy).                                            | Tworzenie scenariuszy obciążeniowych, analiza metryk, raportowanie wyników.                                    |
-| Debugowanie                       | Identyfikacja podstawowych defektów i analiza logów.                                        | Dogłębne debugowanie problemów, analiza logów aplikacji/serwera, korelacja błędów między warstwami.           |
-| Praktyki jakości                  | Trzymanie się checklist, poprawność wykonania testów.                                       | Usprawnianie procesów jakości, proponowanie ulepszeń, optymalizacja zakresu testów.                            |
-| Komunikacja i współpraca          | Raportowanie błędów, praca w zespole.                                                       | Współpraca z developerami, product ownerami, prowadzenie przeglądów testów, mentoring juniorów.                |
-
-TOOLS:
-• Język automatyzacji: Python / Java / JavaScript
-• Selenium / Playwright / Cypress
-• pytest / JUnit / TestNG
-• Allure / ReportPortal
-• Git + systemy CI (GitHub Actions, GitLab CI, Jenkins)
-• Postman, Newman•
-• REST Assured, requests•
-• SQL (PostgreSQL, MySQL)•
-• JMeter / Gatling / k6 (testy wydajności)•
-• Docker do uruchamiania środowisk testowych•
-• TestRail / Zephyr / Xray•
-• Jira, Confluence
-• Browser DevTools
-• narzędzia mocking: WireMock, MockServer•
-• Kubernetes – **mile widziane**
 
 #---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 Iot ENGINEER
@@ -235,6 +160,82 @@ TOOLS:
 • Python do automatyzacji testów hardware (mile widziane)
 
 #---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+PYTHON DEVELOPER
+
+| Kategoria                     | Junior                                                                 | Mid                                                                                     |
+|------------------------------|-------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
+| Składnia i struktury danych  | Podstawowe struktury danych (listy, słowniki, krotki, zbiory).         | Zaawansowane idiomy: list/dict comprehension, f-strings, moduł `collections`.            |
+| OOP                          | Klasy, obiekty, proste dziedziczenie.                                  | SOLID, polimorfizm, wzorce projektowe.                                                   |
+| Zaawansowane mechanizmy      | Podstawy wyjątków (`try/except`).                                      | Dekoratory, generatory, context managers, świadomość GIL.                                |
+| Algorytmy / Złożoność        | Rozwiązywanie prostych problemów bez analizy złożoności.               | Analiza O(n), optymalizacja wyboru struktur danych.                                      |
+| Czysty kod                   |• Zgodność z PEP8, krótkie funkcje.                                      | Refaktoryzacja, modularność, projektowanie architektury.                                |
+| Testy                        |• Proste testy jednostkowe, uruchamianie istniejących testów.            | Testy integracyjne, mocking, `pytest` (fixture’y, parametryzacja).                       |
+| Git                          | clone, commit, push, pull                                               | rebase, rozwiązywanie konfliktów, strategie branchowania.                                |
+| Środowisko pracy             |• `venv`, `pipenv`                                                        | Docker, docker-compose.                                                                  |
+| Bazy danych                  |• CRUD, podstawy SQL, proste ORM                                          | Zaawansowany SQL, indeksy, migracje (Alembic), optymalizacja zapytań.                    |
+| API                          |• Proste endpointy w Flask/Django.                                       | REST, GraphQL, middleware, serializacja, walidacja.                                      |
+| Bezpieczeństwo               |• Podstawy uwierzytelniania.                                              | Zrozumienie XSS, CSRF, SQL Injection, stosowanie dobrych praktyk bezpieczeństwa.         |
+| Wydajność / skalowanie       | Brak wiedzy o optymalizacji.                                            | Cache (Redis), async/await, FastAPI, podstawy profilowania i optymalizacji aplikacji.    |
+
+TOOLS:
+• Python 3.x
+• PyCharm / VS Code
+• pip, venv, pipenv, poetry
+• Git, GitHub/GitLab/Bitbucket
+• pytest, unittest, coverage
+• black, flake8, pylint, mypy
+• Docker, docker-compose
+• Virtualenv / pyenv
+• Jupyter Notebook
+• FastAPI / Django / Flask
+• SQLAlchemy, Alembic
+• Requests, httpx
+• Celery, Redis
+• PostgreSQL / MySQL / SQLite
+• REST API tools: Postman, Insomnia
+• Logging (logging, structlog)
+• CI/CD: GitHub Actions / GitLab CI
+
+#---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+AUTOMATION TEST ENGINEER
+
+| Kategoria                          | Junior Automation Test Engineer                                                             | Mid Automation Test Engineer                                                                                   |
+|-----------------------------------|----------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
+| Podstawy testowania               | Znajomość podstaw ISTQB, rodzaje testów, cykl życia oprogramowania.                         | Głębokie zrozumienie strategii testowania, analiz ryzyka, projektowania scenariuszy testowych.                |
+| Testy manualne                    | Pisanie prostych przypadków testowych i wykonywanie testów.                                 | Projektowanie kompletnych scenariuszy, tworzenie planów testów, analiza defektów i ich priorytów.             |
+| Języki programowania              | Podstawy jednego języka (Python/Java/JavaScript).                                           | Biegłość w języku automatyzacji + dobre praktyki OOP, refaktoryzacja kodu frameworków.                         |
+| Automatyzacja testów              | Tworzenie prostych skryptów automatyzacji.                                                  | Projektowanie frameworków automatyzacji, utrzymywanie i rozwijanie istniejących rozwiązań.                     |
+| Testy UI                          | Selenium, Playwright – podstawy (lokatory, proste testy).                                   | Zaawansowane lokatory, page object pattern, obsługa danych testowych, stabilizacja testów UI.                 |
+| Testy API                         |• Podstawy Postmana, proste testy API (GET/POST).                                             | Automatyzacja API w narzędziach (REST Assured, pytest + requests), mockowanie, testy kontraktowe.              |
+| Testy integracyjne / E2E          |• Uruchamianie gotowych testów E2E.                                                           | Projektowanie i optymalizacja pełnych testów E2E, orkiestracja testów, testy w pipeline’ach CI.               |
+| CI/CD                             |• Znajomość podstaw działania pipeline’ów.                                                    | Tworzenie i konfiguracja pipeline’ów (GitHub Actions, GitLab CI, Jenkins).                                      |
+| Narzędzia testowe                 | Podstawy Jiry, TestRail; podstawy Git.                                                      | Zaawansowane użycie systemów zarządzania testami i Git (branching, code review).                               |
+| Bazy danych                       |• Proste zapytania SQL (SELECT).                                                              | Złożone zapytania, JOINy, testowanie warstw danych, walidacja danych w automatyzacji.                          |
+| Architektura systemu              |• Ogólny zarys działania aplikacji webowych i API.                                            | Analiza architektury systemu, identyfikacja punktów krytycznych, współpraca z developmentem przy projektowaniu.|
+| Testy wydajności                  |• Podstawy JMeter / k6 (uruchamianie scenariuszy).                                            | Tworzenie scenariuszy obciążeniowych, analiza metryk, raportowanie wyników.                                    |
+| Debugowanie                       | Identyfikacja podstawowych defektów i analiza logów.                                        | Dogłębne debugowanie problemów, analiza logów aplikacji/serwera, korelacja błędów między warstwami.           |
+| Praktyki jakości                  | Trzymanie się checklist, poprawność wykonania testów.                                       | Usprawnianie procesów jakości, proponowanie ulepszeń, optymalizacja zakresu testów.                            |
+| Komunikacja i współpraca          | Raportowanie błędów, praca w zespole.                                                       | Współpraca z developerami, product ownerami, prowadzenie przeglądów testów, mentoring juniorów.                |
+
+TOOLS:
+• Język automatyzacji: Python / Java / JavaScript
+• Selenium / Playwright / Cypress
+• pytest / JUnit / TestNG
+• Allure / ReportPortal
+• Git + systemy CI (GitHub Actions, GitLab CI, Jenkins)
+• Postman, Newman•
+• REST Assured, requests•
+• SQL (PostgreSQL, MySQL)•
+• JMeter / Gatling / k6 (testy wydajności)•
+• Docker do uruchamiania środowisk testowych•
+• TestRail / Zephyr / Xray•
+• Jira, Confluence
+• Browser DevTools
+• narzędzia mocking: WireMock, MockServer•
+• Kubernetes – **mile widziane**
+
+#---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 Narzędzia i Technologie Wpólne dla powyższych stanowisk:
 
 | Narzędzie                                             | Gdzie                                   | Status                                                                                                                                                                                                 |
@@ -264,9 +265,19 @@ Jakie kompetencje są potrzebne dla Junior & Mid Automation Engineer
 | **Systemy Kontroli Wersji (Git)** | Podstawowe komendy: `git clone`, `add`, `commit`, `push`.                                                               | Praca na branchach (feature branches), rozwiązywanie konfliktów (merge/rebase), udział w Code Review (zatwierdzanie PR-ów).                 |
 | **Testy Wydajnościowe**           | Uruchamianie gotowych skryptów (np. w JMeter) przygotowanych przez seniorów.                                            | Pisanie scenariuszy obciążeniowych w kodzie (np. k6 w JS/TS lub Gatling), analiza metryk (RPS, latency).                                    |
 
-
-
 #---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Zaobserwowane narzędzia i technologie:
 
+Python Developer:
+-> Zgodność z PEP 8, pisanie czytelnych funkcji.
+-> Podstawy Git (clone, commit, push, pull).
+-> OOP. Wzorce Projektowe, Polimorfizm, Enkapsulacja, Zasady SOLID.
+-> Implementacja prostych widoków/endpointów (np. Flask, Django).
 
+Automatyzacja Testów:
+-> Uruchamianie i pisanie prostych testów jednostkowych (unittest, pytest, mocking).
+-> Użycie środowisk wirtualnych (Docker).
+-> Podstawowe zapytania SQL.
+-> REST, API, Postaman.
+-> Selenium, Playwright.
 

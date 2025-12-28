@@ -1,5 +1,4 @@
 
-
 def mean_arthmetic(lista_ocen):
     sum = 0
     for ocena in lista_ocen:
@@ -56,16 +55,16 @@ if __name__ == "__main__":
     print(my_list[0])  # -> 1
 
     lista_ocen = [5, 4.5, 3.5, 6, 2.5, 4, 6, 5.5, 2, 3]
-    # sum = 0
-    # # sum += lista_ocen [0]
-    # # sum += lista_ocen [1]
-    # for ocena in lista_ocen:
-    #     print ("Suma: ", sum, " ocena ", ocena)
-    #     sum += ocena
-    # print ("Suma: ", sum )
-    # len(lista_ocen)
-    # mean = sum/len(lista_ocen)
-    # print ("srednia artmetyczna", mean )
+    sum = 0
+    # sum += lista_ocen [0]
+    # sum += lista_ocen [1]
+    for ocena in lista_ocen:
+        print ("Suma: ", sum, " ocena ", ocena)
+        sum += ocena
+    print ("Suma: ", sum )
+    len(lista_ocen)
+    mean = sum/len(lista_ocen)
+    print ("srednia artmetyczna", mean )
 
     product = 1
     for ocena in lista_ocen:
