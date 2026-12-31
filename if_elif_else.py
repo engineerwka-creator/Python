@@ -36,7 +36,7 @@ for y in oceny:
     else:
         print ('Lord of the Ring')
 
-print(f"The next number is {a + 1}")
+print(f"The next number is {y + 1}")
 
 #------------------------------------------------------------
 
@@ -121,3 +121,4 @@ for x in numbers:
     if x % 2 == 0:
         print (f"{x} - parzysta")
     else:
+        print (f"{x} - nieparzysta")

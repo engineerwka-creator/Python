@@ -1,5 +1,5 @@
 
-*args → pozwala przekazać dowolną liczbę argumentów pozycyjnych (czyli takich bez nazw).
+# *args → pozwala przekazać dowolną liczbę argumentów pozycyjnych (czyli takich bez nazw).
 
 def suma(*args):
     print(args)
@@ -8,7 +8,7 @@ def suma(*args):
 print(suma(1, 2, 3, 4, 5, 6))
 print(suma(10, 20))
 
-**kwargs → pozwala przekazać dowolną liczbę argumentów nazwanych (czyli takich z nazwami, np. x=5).
+# **kwargs → pozwala przekazać dowolną liczbę argumentów nazwanych (czyli takich z nazwami, np. x=5).
 
 kwargs = {'name': 'Ala', 'age': 25, 'city': 'Warszawa'}
 
